@@ -8,7 +8,7 @@
 | 4 | The User should be able to look at descriptions of products | Med | None |
 | 5 | The User should be able to has access to an employee | High | None |
 | 6 | The User should be able to use a shopping cart | High | if needed |
-| 7 | The User should be able to to receive a transaction receipt | High | Either email or paper  |
+| 7 | The User should be able to to receive a transaction receipt with cashier | High | Either email or paper  |
 | 8 | The User should be able to use cash are card at checkout with cashier| High |None |
 | 9 | The User should be able to complain to a manager | Med | None |
 | 10 | The User should be able to return products with cashier | Med | None  |
