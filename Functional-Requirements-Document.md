@@ -11,7 +11,7 @@
 | 7 | The User should be able to to receive a transaction receipt | High | Either email or paper  |
 | 8 | The User should be able to use cash are card with cashier| High |None |
 | 9 | The User should be able to complain to a manager | Med | None |
-| 10 | The User should be able to return products | Med | None  |
+| 10 | The User should be able to return products with cashier | Med | None  |
 | 11 | The User should be able to give not needed groceries to cashier | Med | None |
 | 12 | The User should be able to checkout groceries with cashier | Med | None |
 | 13 | The User should be able to redeem coupons with cashier | Low | None |
