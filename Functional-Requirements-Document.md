@@ -15,6 +15,6 @@
 | 11 | The User should be able to give not needed groceries to cashier | Med | None |
 | 12 | The User should be able to checkout groceries with cashier | Med | None |
 | 13 | The User should be able to redeem coupons with cashier | Low | None |
-| 14 | The User should be able to send emails to company | Low | None |
+| 14 | The User should be able to send emails to manager | Low | None |
 
 
