@@ -10,7 +10,7 @@
 | 6 | The User should be able to use a shopping cart | High | if needed |
 | 7 | The User should be able to to receive a transaction receipt with cashier | High | Either email or paper  |
 | 8 | The User should be able to use cash are card at checkout with cashier| High |None |
-| 9 | The User should be able to complain to a manager | Med | None |
+| 9 | The User should be able to make complaint to a manager | Med | None |
 | 10 | The User should be able to return products with cashier | Med | None  |
 | 11 | The User should be able to give not needed groceries to cashier | Med | None |
 | 12 | The User should be able to checkout groceries with cashier | Med | None |
