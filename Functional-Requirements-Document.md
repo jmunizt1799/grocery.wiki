@@ -16,12 +16,12 @@
 | 12 | The User should be able to checkout groceries with cashier | Med | None |
 | 13 | The User should be able to redeem coupons with cashier | Low | None |
 | 14 | The User should be able to give feedback by email to manager | Low | None |
-| 15 | The User should be able to use a basket|| None |
-| 16 | The User should be able to ask questions to a manager|| None |
-| 17 | The User should be able to use check at checkout with cashier|| None |
-| 18 | The User should be able to check grocery list|| None |
-| 19 | The User should be able to make complaint to a manager|| None |
-| 20 | The User should be able to give compliment to a manager|| None |
+| 15 | The User should be able to use a basket| Med| None |
+| 16 | The User should be able to ask questions to a manager| High| None |
+| 17 | The User should be able to use check at checkout with cashier| Med| None |
+| 18 | The User should be able to check grocery list| High| None |
+| 19 | The User should be able to make complaint to a manager| High| None |
+| 20 | The User should be able to give compliment to a manager| High| None |
 
 
 
