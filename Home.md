@@ -7,4 +7,4 @@
 
 [Improved Use-Case Diagram](https://github.com/jmunizt1799/grocery/wiki/Improved-Use-Case-Diagram)
 
-[User Interface Prototypes Use case Diagram]
+[User Interface Prototypes Use case Diagram](https://github.com/jmunizt1799/grocery/wiki/User-Interface-Prototypes-Use-case-Diagram)
